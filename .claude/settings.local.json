@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python gerar_tabela.py)",
+      "Bash(pip install:*)",
+      "Bash(python /c/Users/BetoCoin/Desktop/PRIME/gerar_tabela.py)",
+      "Bash(python /c/Users/BetoCoin/Desktop/PRIME/gerar_tabela_cabelo.py)",
+      "Bash(python /c/Users/BetoCoin/Desktop/PRIME/gerar_tabela_unhas.py)",
+      "Bash(python /c/Users/BetoCoin/Desktop/PRIME/gerar_consentimento_laser.py)",
+      "Bash(python /c/Users/BetoCoin/Desktop/PRIME/gerar_tabela_depilacao.py)",
+      "Bash(python /c/Users/BetoCoin/Desktop/PRIME/gerar_menu_A3.py)",
+      "Bash(python /c/Users/BetoCoin/Desktop/PRIME/gerar_tabela_sobrancelhas.py)",
+      "Bash(git config:*)",
+      "Bash(git remote:*)",
+      "Bash(git fetch:*)",
+      "Bash(git pull:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m 'Atualizar serviços e tabela de preços completa:*)",
+      "Bash(git push:*)",
+      "Bash(git commit -m 'Atualizar lista de serviços na marcação e lógica WhatsApp:*)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
